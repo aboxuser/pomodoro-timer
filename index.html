@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>番茄钟计时器</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>🍅 番茄钟</h1>
+    <div class="mode-switch">
+      <button id="workBtn" class="mode-btn active">专注 25 分钟</button>
+      <button id="breakBtn" class="mode-btn">休息 5 分钟</button>
+    </div>
+    <div class="timer-ring">
+      <svg viewBox="0 0 200 200">
+        <circle class="ring-bg" cx="100" cy="100" r="90"></circle>
+        <circle id="ring" class="ring-fg" cx="100" cy="100" r="90"></circle>
+      </svg>
+      <div id="display" class="time-display">25:00</div>
+    </div>
+    <div class="controls">
+      <button id="startBtn" class="control-btn start">开始</button>
+      <button id="resetBtn" class="control-btn reset">重置</button>
+    </div>
+    <p id="status" class="status">准备好了就开始吧！</p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
